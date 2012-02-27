@@ -14,3 +14,14 @@ def contour_length(contour_set):
                total_length += (np.linalg.norm(p0-p1)).sum()
         return total_length
 ```
+
+Fast Marching Method and Level Set Method resources:
+
+http://math.berkeley.edu/~sethian/
+
+http://www.mathworks.com/matlabcentral/fileexchange/24531
+
+http://www.mathworks.com/matlabcentral/fileexchange/6110
+
+http://ktchu.serendipityresearch.org/software/lsmlib/index.html
+
