@@ -19,9 +19,11 @@ Fast Marching Method and Level Set Method resources:
 
 http://math.berkeley.edu/~sethian/
 
+MIT video lecture on Level set and fast marching methods:
+http://ocw.mit.edu/courses/mathematics/18-086-mathematical-methods-for-engineers-ii-spring-2006/video-lectures/lecture-11-level-set-method/
+
 http://www.mathworks.com/matlabcentral/fileexchange/24531
 
 http://www.mathworks.com/matlabcentral/fileexchange/6110
 
 http://ktchu.serendipityresearch.org/software/lsmlib/index.html
-
