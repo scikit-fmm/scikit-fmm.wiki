@@ -1,5 +1,5 @@
 ```python
-def optimal_path(travel_time, starting_point, dx, coords, 
+def optimal_path_2d(travel_time, starting_point, dx, coords, 
                  N=100):
     """
     Find the optimal path from starting_point to the zero contour
