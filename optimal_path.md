@@ -44,3 +44,10 @@ def optimal_path_2d(travel_time, starting_point, dx, coords,
         x = runge_kutta(x, dx)
     return yl, xl
 ```
+
+```python
+def normal_direction(phi):
+    vectors = np.array(np.gradient(phi))
+    norms = np.apply_along_axis(np.linalg.norm, 0, vectors)
+    nv = vectors / norms
+```
