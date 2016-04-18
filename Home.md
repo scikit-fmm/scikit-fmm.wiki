@@ -1,5 +1,25 @@
 Welcome to the scikit-fmm wiki!
 
+# Contour lengths
+
+```python
+from skimage.measure import find_contours
+
+def contour_length(contour_set):
+    """
+    Calculate the length of the contours returned by skimage.measure.find_contours
+    """
+    total_length = 0.0
+    for path in contour_set:
+        for i in range(len(path)-1):
+            p0, p1 = path[i], path[i+1]
+            total_length += (np.linalg.norm(p0-p1)).sum()
+    return total_length
+
+print contour_length(find_contours(phi, 0.0))
+```
+
+Or using the matplotlib contours.
 ```python
 def contour_length(contour_set):
      """
@@ -15,7 +35,7 @@ def contour_length(contour_set):
         return total_length
 ```
 
-Fast Marching Method and Level Set Method resources:
+# Fast Marching Method and Level Set Method resources:
 
 http://math.berkeley.edu/~sethian/
 
